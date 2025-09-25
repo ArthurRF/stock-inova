@@ -1,0 +1,17 @@
+# Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+go.work
+
+# PocketBase
+pb_data/
+pb_migrations/
+
+# Environment files
+.env
+.env.local
